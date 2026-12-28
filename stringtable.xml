@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="SCH_vehicleSeatSwitcher">
+	<Container name="About">
+		<Key ID="STR_SCH_vehicleSeatSwitcher_about_name">
+			<Original>Vehicle Seat Switcher</Original>
+			<English>Vehicle Seat Switcher</English>
+			<Russian>Переключатель мест машины</Russian>
+		</Key>
+		<Key ID="STR_SCH_vehicleSeatSwitcher_about_overview">
+			<Original>A solution for quickly switching seats in vehicles.</Original>
+			<English>A solution for quickly switching seats in vehicles.</English>
+			<Russian>Решение для быстрого переключения мест в машинах.</Russian>
+		</Key>
+	</Container>
+	<Container name="Hints">
+		<Key ID="STR_SCH_vehicleSeatSwitcher_hint_title">
+			<Original>Quick switching seats</Original>
+			<English>Quick switching seats</English>
+			<Russian>Быстрое переключение мест</Russian>
+		</Key>
+		<Key ID="STR_SCH_vehicleSeatSwitcher_hint_description">
+			<Original>Use the keys %3Ctrl + 0..9%4 to quickly switch seats.</Original>
+			<English>Use the keys %3Ctrl + 0..9%4 to quickly switch seats.</English>
+			<Russian>Используй клавиши %3Ctrl + 0..9%4, чтобы быстро переключать места.</Russian>
+		</Key>
+	</Container>
+</Project>
