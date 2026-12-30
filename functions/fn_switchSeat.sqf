@@ -11,7 +11,7 @@ if ((isNull _vehicle) or { !(alive _vehicle) }) exitWith { _switched };
 
 private _seatsInfo = fullCrew [_vehicle, "", true];
 
-if ((count _seatsInfo) == 0) exitWith { _switched };
+if (_seatsInfo isEqualTo []) exitWith { _switched };
 if ((isNull _unit) or { !(_unit getEntityInfo 0) }
 	or { !((lifeState _unit) in ["HEALTHY", "INJURED"]) }) exitWith { _switched };
 
